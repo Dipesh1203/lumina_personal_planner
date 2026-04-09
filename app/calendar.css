@@ -1,0 +1,140 @@
+@import 'tailwindcss';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* Calendar-specific animations */
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes pulseLight {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@keyframes scaleInDate {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Apply animations to calendar elements */
+.calendar-hero {
+  animation: slideInDown 0.6s ease-out;
+}
+
+.calendar-grid {
+  animation: slideInUp 0.6s ease-out;
+}
+
+.calendar-notes {
+  animation: fadeIn 0.8s ease-out;
+}
+
+.date-cell-selected {
+  animation: scaleInDate 0.3s ease-out;
+}
+
+.date-cell-hover:hover {
+  box-shadow: 0 2px 8px rgba(34, 154, 214, 0.15);
+  transition: all 0.2s ease;
+}
+
+.note-entry {
+  animation: slideInUp 0.3s ease-out;
+  transition: all 0.2s ease;
+}
+
+.note-entry:hover {
+  transform: translateX(4px);
+}
+
+/* Smooth transitions for interactive elements */
+button {
+  transition: all 0.2s ease;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Striped lines for notes section when empty */
+.ruled-line {
+  border-bottom: 1px solid #E5E5E5;
+  min-height: 24px;
+}
+
+/* Responsive typography */
+@media (max-width: 768px) {
+  .calendar-hero {
+    animation: slideInDown 0.4s ease-out;
+  }
+
+  .calendar-grid {
+    animation: slideInUp 0.4s ease-out;
+  }
+}
+
+/* Print styles */
+@media print {
+  .calendar-notes input,
+  .calendar-notes button {
+    display: none;
+  }
+
+  .date-cell-selected {
+    background-color: #d4e8f5 !important;
+  }
+}

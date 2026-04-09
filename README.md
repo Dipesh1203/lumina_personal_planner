@@ -4,9 +4,9 @@ An interactive frontend calendar built with Next.js and React. It focuses on pol
 
 ## Submission Links
 
-- Source Code: <https://github.com/your-username/your-repo>
-- Video Demonstration: <https://www.loom.com/share/your-video-link-or-youtube-link>
-- Live Demo: <https://your-deployment-url.vercel.app>
+- Source Code: <https://github.com/Dipesh1203/lumina_personal_planner.git>
+- Video Demonstration: <https://youtu.be/a9RXu4GzGn0>
+- Live Demo: <https://lumina-personal-planner.vercel.app/>
 
 Replace the placeholder links above with your actual repository, recording, and deployment URLs before submitting.
 
